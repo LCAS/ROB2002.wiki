@@ -1,8 +1,16 @@
 The goal of this session is to make you familiar with the LIMO robot platform which will be used throughout all remaining practical sessions and is a key component of the assessment. This includes the robot's components and functionality, tools for remote operation, software development and simulation. You have already used the robot in your first year, but since then, our setup has changed and we hope it is much easier to use. Even, if the concepts covered here seem to be straightforward please go through all the tasks and treat them as a refresher session.
 
-Before you start 
+# Development Environment
 
-We are going to use Visual Studio Code (VSC) which will serve as a development platform but also enable remote interaction with the robot. It is a fairly intuitive development environment but you might want to refer to some [docs](https://code.visualstudio.com/docs) if some of the concepts are not very clear.
+The repository is a good starting point for your code development in this module. It contains a basic setup enabling easy integration with either real or simulated robots through ROS2 and containerisation. It provides a preconfigured [Development Container](https://containers.dev/) with ROS2 installed and a VNC-based light desktop enabling interaction through the browser with the dockerised OS. Most of the instructions in this repository are only tested in the computing labs but you should be able to replicate this setup on your computer at home and continue development from any place.
+
+1. First, switch the lab computer on and select an operating system. We recommend Ubuntu Linux-based Pop!_OS but Windows is also fine. The containerisation is realised through Docker, and for code development and interaction with the robots, we will use Visual Studio Code (VSC). Both Docker and VSC are already installed in the labs and available through the taskbar/dock. On Windows machines, you may need to start the Docker Desktop manually. Open VSC.
+
+1. Clone the repository to your local computer: from Explorer, click on Clone Repository and provide the URL https://github.com/LCAS/ROB2002. Then select the repository destination folder (e.g. Documents) and if prompted, open the repository in VSC and approve the trust option. The local folder structure should be the same as the GitHub repository.
+
+1. Re-open the repository in the container. The first time it happens, this will take some time (minutes), but eventually, the build script will open automatically the browser window with the lite desktop (no-VNC). Click on connect click on "Connect" and enter the password `vscode` when prompted.
+
+Now you are ready to work with a real robot or start the simulation.
 
 # 1 Get to know your LIMO
  * Check the [manufacturer's webpage](https://global.agilex.ai/products/limo) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
