@@ -12,7 +12,7 @@ The repository is a good starting point for your code development in this module
 
 Now you are ready to work with a real robot or start the simulation.
 
-# 3 Basic operations on a real robot
+# 2 Basic operations on a real robot
 
 1. Setup up the real LIMO robot by following points 1,3 and 4 of the following [instructions](https://github.com/LCAS/limo_ros2/wiki/Using-the-real-Limo-Robot).
 
@@ -34,7 +34,7 @@ Now you are ready to work with a real robot or start the simulation.
 
    Try using as few commands as possible.
 
-# 4 Simulator
+# 3 Simulator
 1. To start the simulator, open the terminal and execute the following commands:
    ```
    ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
@@ -45,7 +45,7 @@ Now you are ready to work with a real robot or start the simulation.
    ```
 1. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
 
-# 5 Additional tasks
+# 4 Additional tasks
 1. Try out different wheel configurations as described in [Section 1.7](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#17-mode-switching-method) of the manual.
 1. Learn more about the [nodes](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topics](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Whilst these concepts will be covered later in the course, this will give you a first glimpse into various ROS functionality associated with LIMO.
 1. Learn how to create a simple ROS2 [publisher node](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html) and modify the example such that it sends a single `/cmd_vel` command to control LIMO from the script. 
