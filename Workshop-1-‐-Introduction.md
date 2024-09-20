@@ -8,7 +8,7 @@ The repository is a good starting point for your code development in this module
 
 1. Clone the repository to your local computer: from Explorer, click on Clone Repository and provide the URL https://github.com/LCAS/ROB2002. Then select the repository destination folder (e.g. Documents) and if prompted, open the repository in VSC and approve the trust option. The local folder structure should be the same as the GitHub repository.
 
-1. Re-open the repository in the container. The first time it happens, this will take some time (minutes), but eventually, the build script will open automatically the browser window with the lite desktop (no-VNC). Click on connect click on "Connect" and enter the password `vscode` when prompted.
+1. Re-open the repository in the container. The first time it happens, this will take some time (minutes), but eventually, the build script will open automatically the browser window with the lite desktop (no-VNC). Click on "Connect" and enter the password `vscode` when prompted.
 
 Now you are ready to work with a real robot or start the simulation.
 
@@ -41,7 +41,7 @@ Now you are ready to work with a real robot or start the simulation.
    ```
 1. Inspect the simulated robot and its sensors by running `rviz2` in another terminal window with the following config file `src/limo_gazebosim/rviz/urdf.rviz`. 
    ```
-   rviz2 -d /opt/ros/lcas_addons/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
+   rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
    ```
 1. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
 
