@@ -29,10 +29,10 @@ Now you are ready to work with a real robot or start the simulation.
    Now, adjust the linear components of the `Twist` message and see the resulting trajectory.
 
 1. Using your knowledge of the topic publishing, issue a series of commands that will drive the robot:
-   * in a circle with a radius of 0.5 m;
-   * in a 1 m square.
+   * in a circle with a radius of 1 m;
+   * in a 2 m square.
 
-   Try using as few commands as possible.
+   Use as few commands as possible.
 
 # 3 Simulator
 1. To start the simulator, open the terminal and execute the following commands:
