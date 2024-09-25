@@ -6,15 +6,11 @@ The goal of this session is to refresh your knowledge of creating your own ROS2 
 
 1. Create a package called ROB2002_project with a simple publisher node (no need for the subscriber node) using the procedure outlined in the [official ROS2 tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Py-Publisher-And-Subscriber.html). Pay attention when declaring dependencies. Build the package using `colcon`, source the workspace and run the publisher node.
 
-1. Modify the node so that it continuously publishes a Twist message on the `cmd_vel` topic. First, change the message type from String to Twist (import from `geometry_msg.msg`) and the topic name from `topic` to `cmd_vel`. Adjust the `timer_period ` to 2.0 s. and set the linear x velocity of the Twist message to 0.1. Remember to add `geometry_msg` to your dependencies in package.xml. Try it out with the simulator or the real robot running.
+1. Modify the node so that it continuously publishes a Twist message on the `cmd_vel` topic. First, change the message type from `String` to `Twist` (import from `geometry_msg.msg`) and the topic name from `topic` to `cmd_vel`. Adjust the `timer_period` to 2.0 s. and set the linear x velocity of the `Twist` message to 0.1. Remember to add `geometry_msg` to your dependencies in *package.xml*. Try the new publisher together with the simulator or the real robot running.
 
-1. Once confirmed that everything is fine, it is now time to commit the changes to your repository and sync with the GitHub account. It is part of good programming practice to update your projects incrementally. It is also worth taking note of all the steps required for building and modifying your own ROS packages. Why not create your own Wiki page listing all the steps there so that you have them handy next time, learning at the same time good practice in documenting your code?
+1. Once confirmed that everything is fine, it is now time to commit the changes to your repository and sync with the GitHub account, you can use VSC Source Control panel for that. It is part of good programming practice to update your projects incrementally. It is also worth taking note of all the steps required for building and modifying your own ROS packages. Why not create your own Wiki page listing all the steps there so that you have them handy next time, learning at the same time good practice in documenting your code?
 
 # A mover node with laser
-
-
-
-
 
 # A colour object detector
 - tune for different colours
