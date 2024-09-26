@@ -10,6 +10,8 @@ The goal of this session is to refresh your knowledge of creating your own ROS2 
 
 1. Once confirmed that everything is fine, it is now time to commit the changes to your repository and sync with the GitHub account, you can use VSC Source Control panel for that. It is part of good programming practice to update your projects incrementally. It is also worth taking note of all the steps required for building and modifying your own ROS packages. Why not create your own Wiki page listing all the steps there so that you have them handy next time, learning at the same time good practice in documenting your code?
 
+1. Using the above code as a template, implement a behaviour which rotates the robot in place by an angle in a fixed number of repeating steps. To achieve that, you will need to modify the `Twist` message to specify the angular speed, and introduce a counter check in `timer_callback` which will stop the [Timer](https://docs.ros2.org/galactic/api/rclpy/api/timers.html) and the repetitions (use the `Timer.cancel()` function). Adjust the angular velocity and number of steps parameters such that the robot executes a full rotation in 8 steps.
+
 # A mover node with laser
 
 # A colour object detector
