@@ -16,9 +16,9 @@ The following behaviours demonstrate two basic autonomous robot movements that c
 
 1. Using the above code as a template, implement a behaviour which rotates the robot in place by an angle in a fixed number of repeating steps. To achieve that, you will need to modify the `Twist` message to specify the angular speed, and introduce a counter check in `timer_callback` which will stop the [Timer](https://docs.ros2.org/galactic/api/rclpy/api/timers.html) and the repetitions (use the `Timer.cancel()` function). Adjust the angular velocity and number of steps parameters such that the robot executes a full rotation in 8 steps.
 
-1. The provided `rob2002_tutorial` package contains the c node which implements a simple laser-based obstacle avoidance behaviour. Add the note to your own `rob2002_project` package (do not forget about dependencies and declaring a new script in `setup.py`) and try it out with the robot deployed around the geometric shapes. You might need to stack the shapes to make them visible to the laser. 
+1. The provided `rob2002_tutorial` package contains the [mover_laser.py]() node which implements a simple laser-based obstacle avoidance behaviour. Add the note to your own `rob2002_project` package (do not forget about dependencies and declaring a new script in `setup.py`) and try it out with the robot deployed around the geometric shapes. You might need to stack the shapes to make them visible to the laser. 
 
-1. Modify the *mover* behaviour such that its execution is time-limited: introduce a parameter that will stop the roaming behaviour after a set number of seconds. Now, try out different time limits (e.g. 1, 2 and 3 min.) and note the subjective area coverage for each setting.
+1. Modify the *mover* behaviour such that its execution is time-limited: introduce a parameter that will stop the roaming behaviour after a set number of seconds. Then, try out different time limits (e.g. 1, 2 and 3 min.) and note the subjective area coverage for each setting.
 
 # A colour object detector
 - tune for different colours
