@@ -18,7 +18,7 @@ The following behaviours demonstrate two basic autonomous robot movements that c
 
 1. The provided `rob2002_tutorial` package contains the [mover_laser.py]() node which implements a simple laser-based obstacle avoidance behaviour. Add the note to your own `rob2002_project` package (do not forget about dependencies and declaring a new script in `setup.py`) and try it out with the robot deployed around the geometric shapes. You might need to stack the shapes to make them visible to the laser. 
 
-1. Modify the *mover* behaviour such that its execution is time-limited: introduce a parameter that will stop the roaming behaviour after a set number of seconds. Then, try out different time limits (e.g. 1, 2 and 3 min.) and note the subjective area coverage for each setting.
+1. Modify the *mover_laser* behaviour such that its execution is time-limited: introduce a parameter that will stop the roaming behaviour after a set number of seconds. Then, try out different time limits (e.g. 1, 2 and 3 min.) and note the subjective area coverage for each setting.
 
 # A colour object detector
 - tune for different colours
