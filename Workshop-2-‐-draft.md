@@ -32,4 +32,4 @@ The following nodes demonstrate the basic functionality required for detecting a
 
 1. The [counter_basic.py](https://github.com/LCAS/ROB2002/blob/main/rob2002_tutorial/rob2002_tutorial/counter_basic.py) node demonstrates how to subscribe to the object detector and enable a simple object counting functionality. Perform a similar procedure as with the object detector, to incorporate that node into your project. Then run the node alongside the detector and observe the output while adding the objects in front of the robot. Try it both in simulation and on the real robot.
 
-You have now all the functionality needed for the autonomous object counter!
+You have now all the functionality needed for the autonomous object counter! Try running the movement nodes together with the detector and counter nodes and note any potential challenges you might face in future sessions.
