@@ -19,6 +19,12 @@ The easiest way to log ROS topics to a text file is through a Unix [standard out
 
 One simple solution to store ROS topic data in a format suitable for further analysis is to change the output format to tabular CVS format which can there be easily imported into Python. Let's take our previous example to illustrate the principle. Run the `ros2 topic echo --csv /odom > odom_log.csv`. Check out the resulting file and discuss how to import such data into Python for further processing.
 
+Run one of the mover behaviours and collect the information about the odometry topic. Let's also separate our evaluation files and data from ROS packages. Log the odometry data using the following command: `ros2 topic echo --csv /odom > evaluation/data/odom_log.csv`. Inspect the files and note where it is located and which columns correspond to x,y coordinates of the robot position. Then run the data visualisation script that demonstrates a simple reading of tabular data and visualising the recorded odometry message (x, y coordinates).
+
+## Image data
+
+For image data, it is desirable to store camera and processed images in an image format rather than rows of data. 
+
 ## Additional considerations:
  - Launch file (for real and simulated robot), introduce a node parameter
  - Creating own simulated worlds in Gazebo
