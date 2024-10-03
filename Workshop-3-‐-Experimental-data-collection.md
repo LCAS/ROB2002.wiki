@@ -6,8 +6,7 @@ This workshop is about:
 
 # Preliminaries
 
-First, synchronise your fork with the main repository on GitHub (`Sync fork`) as some structural changes were made and new files were added. Then clone or pull the repository to your local PC and re-open it in the dev container using VSC.
-
+First, synchronise your fork with the main repository on GitHub (`Sync fork`) as some structural changes were made and new files were added. Then clone or pull the repository to your local PC and re-open it in the dev container using VSC. Rebuild the updated packages `colcon build --symlink-install`, source the repository `source install/setup.bash` and then, in a new terminal run the simulator (or a real robot). Test all the developed functionality from Workshop 2. For example, to run the detector node, in a new terminal source the repository again and then run `ros2 run rob2002_tutorial detect_basic.py`. 
 
 
 ## Launch files
