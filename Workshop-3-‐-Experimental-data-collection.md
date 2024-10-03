@@ -13,6 +13,10 @@ First, synchronise your fork with the main repository on GitHub (`Sync fork`) as
 
 Instead of running each node every time you work on your project, you can set up a launch file automatically starting all specified nodes. An example launch file [detect_count.launch.py](https://github.com/gcielniak/ROB2002/blob/main/src/rob2002_tutorial/launch/detect_count.launch.py) is included in the `rob2002_tutorial` repository demonstrating how to start both the detection and counting nodes. First, incorporate that launch file into your project, keeping in mind that some changes are required to the `setup.py` file ([lines 2-3](https://github.com/gcielniak/ROB2002/blob/main/src/rob2002_tutorial/setup.py#L2-L3) and [line 15](https://github.com/gcielniak/ROB2002/blob/main/src/rob2002_tutorial/setup.py#L15) need to be copied over). Once you test that everything runs as required (`ros2 launch rob2002_project detect_count.launch.py`), modify the launch file such it also starts the movement node. 
 
+## Basic data logging
+
+The easiest way to log ROS topics to a text file is through a Unix standard output redirection. For example, to log the output topic from the detector ('/object_polygon'), issue the standard topic inspection command `ros2 topic echo /object_polygon` and add the following redirection to the end of the command ` > detector_log.txt`. Leave it running for a while and then inspect the content of the 'my_log.txt'. This way, you can log not only every possible ROS topic but also any output from the node being printed to the terminal. Try it out with the counting node `ros2 run rob2002_tutorial count_basic.py > counter_log.txt`.
+
 ## Additional considerations:
  - Launch file (for real and simulated robot), introduce a node parameter
  - Creating own simulated worlds in Gazebo
