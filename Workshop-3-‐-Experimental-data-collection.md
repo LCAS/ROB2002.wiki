@@ -15,7 +15,7 @@ Instead of running each node every time you work on your project, you can set up
 
 ## Basic data logging
 
-The easiest way to log ROS topics to a text file is through a Unix [standard output redirection](https://learning.lpi.org/en/learning-materials/010-160/3/3.2/3.2_01/). For example, to log the output topic from the detector (`/object_polygon`), issue a ROS topic inspection command `ros2 topic echo /object_polygon` and add the following redirection to the end of the command ` > detector_log.txt`. Leave it running for a while and then inspect the content of the 'my_log.txt'. This way, you can log not only every possible ROS topic but also any output from the node being printed to the terminal. Try it out for example with the counting node `ros2 run rob2002_tutorial count_basic.py > counter_log.txt`.
+The easiest way to log ROS topics to a text file is through a Unix [standard output redirection](https://learning.lpi.org/en/learning-materials/010-160/3/3.2/3.2_01/). For example, to log the output topic from the detector (`/object_polygon`), issue a ROS topic inspection command `ros2 topic echo /object_polygon` and add the following redirection to the end of the command ` > detector_log.txt`. Leave it running for a while and then inspect the content of the 'my_log.txt'. This way, you can log not only every possible ROS topic but also any output from the node being printed to the terminal. Try it out for example with the console output of the counting node `ros2 run rob2002_tutorial count_basic.py > counter_log.txt`.
 
 ## Additional considerations:
  - Launch file (for real and simulated robot), introduce a node parameter
