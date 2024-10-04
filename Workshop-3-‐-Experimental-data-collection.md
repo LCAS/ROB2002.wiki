@@ -12,7 +12,7 @@ First, synchronise your fork with the main repository on GitHub (`Sync fork`) as
 
 ## Storing image data
 
-For image data, it is common to store the camera and processed images in an image file format rather than as rows of tabular data.  
+For image data, it is common to store the camera and processed images in an image file format rather than as rows of tabular data. The image logging functionality is included in the updated `basic_counter.py` node. Check the code first to see how that is implemented. Then run the detector whilst placing the robot in front of the red object. Inspect the saved images.  
 
 ## Addon: Launch files
 
