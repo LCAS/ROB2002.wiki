@@ -2,7 +2,7 @@
 
 First, synchronise your fork with the main repository on GitHub (`Sync fork`) as some structural changes were made and new files were added. Then clone or pull the repository to your local PC and re-open it in the dev container using VSC. Rebuild the updated packages `colcon build --symlink-install`, and source the repository `source install/setup.bash`. 
 
-## Rectangle class and IoU
+## The Rectangle class and IoU
 
 The tutorial repository includes a helper class called Rectangle. Familiarise yourself with the class and its methods. Then, calculate, first by hand and then with the use of the class, an Intersection over Union between the two following bounding boxes (x, y, w, h): A = 10, 10, 20, 30 and B = 15, 10, 25, 20. Remember to specify the correct coordinates as Rectangle operates on corners rather than width/height. Compare if the manual results correspond to those obtained through your Python script.
  
