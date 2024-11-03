@@ -4,7 +4,7 @@ First, synchronise your fork with the main repository on GitHub (`Sync fork`) as
 
 ## The Rectangle class and IoU
 
-The tutorial repository includes a helper class called Rectangle. Familiarise yourself with the class and its methods. Then, calculate, first by hand and then with the use of the provided class, an Intersection over Union between the two following bounding boxes (x, y, w, h): A = 10, 10, 20, 30 and B = 15, 5, 25, 30. Remember to specify the correct coordinates as Rectangle operates on corners rather than width/height. Drawing the rectangles might help you with the calculations. Compare if the manual results correspond to those obtained through your Python script.
+The tutorial repository includes a helper class called Rectangle. Familiarise yourself with the class and its methods. Then, calculate, first by hand and then with the use of the provided class, an Intersection over Union between the two following bounding boxes (x, y, w, h): A = 10, 10, 20, 30 and B = 15, 5, 25, 30. Remember to specify the correct coordinates as Rectangle operates on corners rather than width/height. Drawing the rectangles might help you with the calculations. Compare if the manual results correspond to those obtained through your Python script. If my calculations were correct, the IoU = 0.385.
  
 ## Detection metrics
 
