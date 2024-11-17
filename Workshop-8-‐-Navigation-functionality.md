@@ -33,7 +33,7 @@ The navigation stack is using the metric maps of the environment which need to b
 
 1. Save the created map using _map_saver_: `ros2 run nav2_map_server map_saver_cli -f my_map`.
 
-1. Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. in rob2002_tutorial/maps/`). 
+1. Inspect the created files including _my_map.yaml_ and _.pgm_. It is a good practice to store these files in the `maps` folder of your development package (e.g. in `rob2002_tutorial/maps/`). 
 
 1. You can now terminate the slam_toolbox and restart the simulator. To use the newly created map, launch the navigation stack with an additional parameter specifying the map file: `ros2 launch limo_navigation limo_navigation.launch.py map:=my_map.yaml use_sim_time:=true`. If your map files are stored in the maps folder, remember to source your workspace first and then issue `ros2 launch limo_navigation limo_navigation.launch.py map:=src/rob2002_tutorial/maps/my_map.yaml use_sim_time:=true`. Note the performance of the robot localisation component whilst navigating around.
 
