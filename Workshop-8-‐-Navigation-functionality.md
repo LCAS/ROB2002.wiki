@@ -39,4 +39,4 @@ The navigation stack is using the metric maps of the environment which need to b
 
 1. Modify the simulation environment by adding 2-4 new static obstacles, remap the environment again and save the resulting map. Note the changes in localisation/navigation quality when using the two maps built before and after the modifications. 
 
-1. Run the slam_toolbox on the real robot, map the lab and use the map with the navigation stack to direct the robot to selected points in the environment. Identify the difficult spots - what might be the reasons for the lower performance in such places?
+1. Run the slam_toolbox with the real robot, map the lab and use the map with the navigation stack to direct the robot to selected points in the environment. Identify the difficult spots - what might be the reasons for the lower performance in such places?
