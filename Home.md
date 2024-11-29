@@ -19,4 +19,4 @@ This repository is a companion resource for the Evaluation for Robotics module, 
 
 [Workshop 9 - Waypoing Navigation](https://github.com/LCAS/ROB2002/wiki/Workshop-9-%E2%80%90-Waypoint-Navigation)
 
-[Workshop 10 - Object Localisation](Workshop 10 ‐ Object Localisation)
+[Workshop 10 - Object Localisation](https://github.com/LCAS/ROB2002/wiki/Workshop-10-%E2%80%90-Object-Localisation)
