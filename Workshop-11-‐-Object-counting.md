@@ -8,9 +8,9 @@ The repository contains a new node [`counter_3d.py`](https://github.com/LCAS/ROB
 
 * To see how the counter works, launch the simulator with the default environment: `ros2 launch limo_gazebosim limo_gazebo_diff.launch.py`.
 * Insert a number of small red objects in Gazebo and place them around the robot so that not all of them are immediately visible. You might need to move the robot and the objects manually into a location with more free space around. Remember that you can copy and paste one object to avoid editing multiple objects.
-* Run the `detector_3d` node by issuing `ros2 run rob2002_tutorial detector_3d`. This time, the detector is not visualising the image processing steps to reduce processing delays but you can change that by setting `visualisation=True` if required.
-* Run the `counter_3d` node by issuing `ros2 run rob2002_tutorial counter_3d`. The node prints out a full list of all objects in the terminal.
-* You can also visualise the counted objects in rviz. Run rviz, change Fixed Frame to `odom`, add Robot Model with Description Topic `/robot_description` and then Add/By topic `/object_count_array`. You should see arrows indicating the location of individual objects.
+* Run the detector node by issuing `ros2 run rob2002_tutorial detector_3d`. This time, the detector is not visualising the image processing steps to reduce processing delays but you can change that by setting `visualisation=True` if required.
+* Run the counter node by issuing `ros2 run rob2002_tutorial counter_3d`. The node prints out a full list of all objects in the terminal.
+* You can also visualise the counted objects in rviz. Run rviz, change `Fixed Frame` to `odom`, add `Robot Model` with `Description Topic` `/robot_description` and then `Add/By topic` `/object_count_array`. You should see arrows indicating the location of individual objects.
 
 ## Task 2 - Counting and moving
 
