@@ -1,26 +1,22 @@
-The goal of this session is to make you familiar with the LIMO robot platform which will be used throughout all remaining practical sessions and is a key component of the assessment. This includes the robot's components and functionality, tools for remote operation, software development and simulation. You have already used the robot in your first year, but since then, our setup has changed and we hope it is much easier to use. Even, if the concepts covered here seem to be straightforward please go through all the tasks and treat them as a refresher session.
+The goal of this session is to make you familiar with the LIMO robot platform, which will be used throughout all remaining practical sessions and is a key component of the assessment. This includes the robot's components and functionality, tools for remote operation, software development and simulation. You might have already used the robot in your first year, but since then, our setup has changed, and we hope it is much easier to use. Even if the concepts covered here seem to be straightforward, please go through all the tasks and treat them as a refresher session.
 
 # 1 Development Environment
 
-The repository is a good starting point for your code development in this module. It contains a basic setup enabling easy integration with either real or simulated robots through ROS2 and containerisation. It provides a preconfigured [Development Container](https://containers.dev/) with ROS2 installed and a VNC-based light desktop enabling interaction through the browser with the dockerised OS. Most of the instructions in this repository are only tested in the computing labs but you should be able to replicate this setup on your computer at home and continue development from any place.
+This repository contains all workshop tasks and examples, serving as a valuable reference point for your own code development in this module. Let's start with setting up our software environment first.
 
-1. First, switch the lab computer on and select an operating system. We recommend Ubuntu Linux-based Pop!_OS but Windows is also fine. The containerisation is realised through Docker, and for code development and interaction with the robots, we will use Visual Studio Code (VSC). Both Docker and VSC are already installed in the labs and available through the taskbar/dock. On Windows machines, you may need to start the Docker Desktop manually. Open VSC.
+1. Switch the lab computer on and select an operating system. We recommend Ubuntu Linux-based Pop!_OS but Windows is also fine. The containerisation is realised through Docker, and for code development and interaction with the robots, we will use Visual Studio Code (VSC). Both Docker and VSC are already installed in the labs and available through the taskbar/dock. On Windows machines, you may need to start Docker Desktop manually. Open VSC.
 
-1. Clone the repository to your local computer: from Explorer, click on Clone Repository and provide the URL https://github.com/LCAS/ROB2002. Then select the repository destination folder (e.g. Documents) and if prompted, open the repository in VSC and approve the trust option. The local folder structure should be the same as the GitHub repository.
-
-1. Re-open the repository in the container. The first time it happens, this will take some time (minutes), but eventually, the build script will open automatically the browser window with the lite desktop (no-VNC). Click on "Connect" and enter the password `vscode` when prompted.
-
-Now you are ready to work with a real robot or start the simulation.
+1. Set up your own working repository on GitHub by starting from the [rob2002-ws template](https://github.com/LCAS/rob2002-ws). The template includes a Docker image based on this repository, so you should be able to run the provided examples and use them in your own project. Follow all the instructions provided with the rob2002-ws repository, which should result in a working software environment.
 
 # 2 Basic operations on a real robot
 
-1. Setup up the real LIMO robot by following points 1,3 and 4 of the following [instructions](https://github.com/LCAS/limo_ros2/wiki/Using-the-real-Limo-Robot).
+1. Set up the real LIMO robot by following points 1,3 and 4 of the following [instructions](https://github.com/LCAS/limo_ros2/wiki/Using-the-real-Limo-Robot).
 
-1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might want to also refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
+1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might also want to refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
 
-1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the remote desktop. To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add new visualisation for sensors not included in the provided configuration (e.g. odometry).
+1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the remote desktop. To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add a new visualisation for sensors not included in the provided configuration (e.g. odometry).
 
-1. Teleoperation. Leave the RVIZ running. In a new terminal start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
+1. Teleoperation. Leave the RVIZ running. In a new terminal, start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
 
 1. Let's now send some basic robot control commands using ROS topics. The robot's speed can be controlled by the `/cmd_vel` topic. Use the `ros2 topic pub` functionality to send a single `Twist` message (linear and angular velocity command) as in this example:
    ```
@@ -43,7 +39,7 @@ Now you are ready to work with a real robot or start the simulation.
    ```
    rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
    ```
-1. Repeat the tasks from Section 3 which used the real robot but this time in the simulated environment.
+1. Repeat the tasks from Section 3, which used the real robot, but this time in the simulated environment.
 
 # 4 Additional tasks
 1. Try out different wheel configurations as described in [Section 1.7](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#17-mode-switching-method) of the manual.
