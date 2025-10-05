@@ -35,9 +35,9 @@ This repository contains all workshop tasks and examples, serving as a valuable 
    ```
    ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
    ```
-1. Inspect the simulated robot and its sensors by running `rviz2` in another terminal window with the following config file `src/limo_gazebosim/rviz/urdf.rviz`. 
+1. Inspect the simulated robot and its sensors by running `rviz2` in another terminal window with the following config file: 
    ```
-   rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
+   rviz2 -d /opt/ros/lcas/install/limo_gazebosim/share/limo_gazebosim/rviz/urdf.rviz
    ```
 1. Repeat the tasks from Section 3, which used the real robot, but this time in the simulated environment.
 
