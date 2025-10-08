@@ -12,9 +12,11 @@ This repository contains all workshop tasks and examples, serving as a valuable 
 
 1. Set up the real LIMO robot by following points 1,3 and 4 of the following [instructions](https://github.com/LCAS/limo_ros2/wiki/Using-the-real-Limo-Robot).
 
+1. Write down somewhere handy (e.g. in your project repo) the Zenoh connection command, as this is going to be used often when working with real robots: `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:7447`.
+
 1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might also want to refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
 
-1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the remote desktop. To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add a new visualisation for sensors not included in the provided configuration (e.g. odometry).
+1. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d /opt/ros/lcas/install/limo_description/share/limo_description/rviz/model_sensors_real.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed in the remote desktop. To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add a new visualisation for sensors not included in the provided configuration (e.g. odometry).
 
 1. Teleoperation. Leave the RVIZ running. In a new terminal, start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard. Have fun, but pay attention to other robots and your human fellows, though!
 
@@ -35,9 +37,9 @@ This repository contains all workshop tasks and examples, serving as a valuable 
    ```
    ros2 launch limo_gazebosim limo_gazebo_diff.launch.py
    ```
-1. Inspect the simulated robot and its sensors by running `rviz2` in another terminal window with the following config file `src/limo_gazebosim/rviz/urdf.rviz`. 
+1. Inspect the simulated robot and its sensors by running `rviz2` in another terminal window with the following config file: 
    ```
-   rviz2 -d /opt/ros/lcas/src/limo_ros2/src/limo_gazebosim/rviz/urdf.rviz
+   rviz2 -d /opt/ros/lcas/install/limo_gazebosim/share/limo_gazebosim/rviz/urdf.rviz
    ```
 1. Repeat the tasks from Section 3, which used the real robot, but this time in the simulated environment.
 
