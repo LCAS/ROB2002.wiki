@@ -37,4 +37,4 @@ The new counter allows the robot to register objects from different viewpoints.
  * The counter's key parameter is `detection_threshold`. Set that to different values and note its behaviour with different robot speeds and object sizes.
 
 # Real robot
-* Try the detector and counter on the real robot with real colour objects. You will need to set the `real_robot` variable in the detector to `True` and adjust the ranges of the colour filters. Try it out with the odometry first and then use the map-based navigation.
+Try the detector and counter on the real robot with real colour objects. You will need to set the `real_robot` variable in the detector to `True` and adjust the ranges of the colour filters. Try it out with the odometry first and then use the map-based navigation.
